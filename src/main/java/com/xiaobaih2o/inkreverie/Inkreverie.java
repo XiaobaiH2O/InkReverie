@@ -1,5 +1,6 @@
 package com.xiaobaih2o.inkreverie;
 
+import com.xiaobaih2o.inkreverie.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.util.Identifier;
@@ -21,6 +22,7 @@ public class Inkreverie implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
+		ModItems.registerModItems();
 		LOGGER.info("Hello Fabric world!");
 	}
 
