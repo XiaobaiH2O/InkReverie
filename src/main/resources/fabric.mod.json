@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "inkreverie",
+	"version": "${version}",
+	"name": "inkreverie",
+	"description": "立志于制作一款别具风格的冒险模组！ Bilibili：@白色橘子派",
+	"authors": [
+		"白色橘子派"
+	],
+	"contact": {
+		"homepage": "https://b23.tv/VEOpnRT",
+		"sources": "https://github.com/XiaobaiH2O/Ink-Reverie.git"
+	},
+	"license": "MIT",
+	"icon": "assets/inkreverie/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.xiaobaih2o.inkreverie.Inkreverie"
+		],
+		"fabric-datagen": [
+			"com.xiaobaih2o.inkreverie.InkreverieDataGenerator"
+		],
+		"client": [
+			"com.xiaobaih2o.inkreverie.InkreverieClient"
+		]
+	},
+	"mixins": [
+		"inkreverie.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
